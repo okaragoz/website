@@ -125,6 +125,55 @@
           "cutout": true
         }
       ],
+      "benchmarksTitle": "Benchmarks",
+      "benchmarksLede": "Every case below is run from the repository and checked against the published reference. The numbers are the ones on the benchmarks page of the documentation, reproduced here so the page can be read without leaving it.",
+      "benchmarks": [
+        {
+          "src": "/images/code/mileva-bench-blankenbach.svg",
+          "type": "image",
+          "caption": "The Blankenbach box benchmark. Each case is within about half a per cent of the published Nusselt number once the grid is refined, and the error roughly halves per refinement.",
+          "w": 740,
+          "h": 360,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/mileva-bench-ht.svg",
+          "type": "image",
+          "caption": "The spherical annulus against Hernlund and Tackley (2008). The isoviscous and internally heated cases agree closely; the large viscosity contrast case is time dependent and sits further out, which is also where the published reference carries its own large uncertainty.",
+          "w": 740,
+          "h": 400,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/mileva-bench-king.svg",
+          "type": "image",
+          "caption": "Compressible convection in the anelastic liquid approximation, against the extrapolated ASPECT reference of King et al. (2010). Every value at the finer grid is inside one per cent.",
+          "w": 740,
+          "h": 400,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/mileva-bench-conduction.svg",
+          "type": "image",
+          "caption": "A conducting state has an exactly known answer, Nu = 1, so what is left is the discretisation error on its own. Both annulus geometries converge at second order.",
+          "w": 740,
+          "h": 340,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/mileva-bench-work.svg",
+          "type": "image",
+          "caption": "Work against dissipation. The two must balance exactly, which makes the ratio a direct check on the Stokes operator at viscosity contrasts far beyond anything the convection cases reach.",
+          "w": 740,
+          "h": 340,
+          "cutout": true,
+          "invert": true
+        }
+      ],
       "galleryColumns": 1,
       "examples": [
         "Onset of convection",
@@ -246,6 +295,46 @@
           "cutout": true
         }
       ],
+      "benchmarksTitle": "Benchmarks",
+      "benchmarksLede": "The cases shipped under test/ and in cases/, checked against their published references. The numbers are the ones on the benchmarks page of the documentation.",
+      "benchmarks": [
+        {
+          "src": "/images/code/milet-bench-blankenbach.svg",
+          "type": "image",
+          "caption": "Blankenbach case 1a at three resolutions. The root mean square velocity is within a quarter of a per cent everywhere; the Nusselt error falls at order 1.2 to 1.6, and Richardson extrapolation puts the converged value within 0.1 per cent of the reference.",
+          "w": 740,
+          "h": 310,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/milet-bench-advection.svg",
+          "type": "image",
+          "caption": "The same case run with three different advection schemes, which is the most useful benchmark of the set: it is the measurement that condemned the old reprojection step and justified replacing it.",
+          "w": 740,
+          "h": 310,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/milet-bench-king.svg",
+          "type": "image",
+          "caption": "Compressible convection in the truncated anelastic liquid approximation, against ASPECT. The Boussinesq limit is recovered when the dissipation number is driven to zero.",
+          "w": 740,
+          "h": 330,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/milet-bench-vankeken.svg",
+          "type": "image",
+          "caption": "The van Keken Rayleigh-Taylor benchmark, comparing the height of the first velocity peak. Within about one per cent from the coarsest grid upwards.",
+          "w": 740,
+          "h": 310,
+          "cutout": true,
+          "invert": true
+        }
+      ],
       "galleryColumns": 3,
       "examples": [
         "Subduction",
@@ -274,6 +363,124 @@
         }
       ],
       "citation": "Karagoz, O. (2026). A Mantle Viscosity Threshold for Eclogite Foundering on Venus. Journal of Geophysical Research: Planets, in revision."
+    },
+    {
+      "slug": "superg",
+      "logo": "",
+      "name": "SuperG",
+      "expansion": "GPU convection of power-law fluids",
+      "tagline": "A pseudo-transient fluid dynamics code in Julia, written to run on a laptop GPU.",
+      "accent": "#134961",
+      "role": "Author",
+      "facts": [
+        {
+          "label": "Language",
+          "value": "Julia, with ParallelStencil"
+        },
+        {
+          "label": "Method",
+          "value": "Staggered MAC grid, accelerated pseudo-transient Stokes"
+        },
+        {
+          "label": "Backends",
+          "value": "Apple GPU through Metal in single precision, CPU threads in double"
+        },
+        {
+          "label": "Geometry",
+          "value": "2-D, axisymmetric r-z and 3-D"
+        }
+      ],
+      "summary": "SuperG solves thermal convection of power-law fluids. It grew out of a laboratory question rather than a computational one: the analogue experiments run on polymer fluids whose viscosity depends on both strain rate and temperature, and nothing I had to hand would simulate the tank itself at a useful speed. The code solves momentum and energy on a staggered grid, either in the Stokes limit for a high Prandtl number fluid such as the silicone in a laboratory tank, or with inertia for a finite Prandtl number fluid such as water. The same kernels run on a laptop GPU and on CPU threads, so the development loop and the production run are the same code.",
+      "architecture": "Three files do the work. src/SuperG.jl holds the configuration, the initialisation, every stencil kernel, the Stokes solver, the energy step and the diagnostics. src/projection.jl holds the Navier-Stokes projection solver and its geometric multigrid. The dimensionality is a parameter rather than a separate code path, so 2-D, axisymmetric and 3-D share one set of kernels. Every kernel is a ParallelStencil @parallel_indices function, and each pseudo-transient iteration runs three of them in turn: cells, then edges, then faces. A serial MATLAB implementation of the same numerics is kept alongside, and the two are held against each other.",
+      "run": "SUPERG_BACKEND=Metal julia --project=. examples/rb3d.jl 1e5 64 64 16",
+      "runNote": "The backend is an environment variable read before the module loads, so the same script runs on the GPU or on CPU threads without edits. Metal is single precision only, which is why the Float32 path has its own tolerances. Every run writes a log and a CSV flushed line by line, plus ParaView files that can be opened while the run is still going.",
+      "media": [
+        {
+          "src": "/images/code/superg-rb3d.webp",
+          "type": "gif",
+          "caption": "Rayleigh-Benard convection at Ra = 10^5, Pr = 7, in a 4:4:1 box at 128x128x32 cells: temperature with velocity arrows. Computed on an Apple M5 GPU.",
+          "w": 760,
+          "h": 599
+        }
+      ],
+      "sections": [
+        {
+          "title": "Physics",
+          "items": [
+            "Power-law viscosity with a temperature-dependent consistency K(T), relaxed in log space between runs of the solver.",
+            "The full div(2 eta D) deviatoric stress rather than eta times the Laplacian, so gradients in viscosity are carried rather than dropped.",
+            "Correct cylindrical operators in the axisymmetric case: the hoop stress, the 1/r terms and u/r, which a Cartesian stencil on an r-z grid silently gets wrong.",
+            "Two regimes from one configuration flag. The Stokes limit for a high Prandtl number fluid such as polydimethylsiloxane, and the full Navier-Stokes equations with inertia for something like water at Pr = 7.",
+            "Energy transported by MUSCL advection with a van Leer limiter and an SSP-RK2 step, with ghost-cell boundary conditions shared by every wall type."
+          ]
+        },
+        {
+          "title": "Numerics and solvers",
+          "items": [
+            "Accelerated pseudo-transient Stokes following Rass and others (2022), which turns the saddle-point problem into a local iteration that maps cleanly onto a GPU.",
+            "A projection solver with geometric multigrid for the finite Prandtl number case, which costs one to three V-cycles per step instead of a dual time-stepping loop.",
+            "Implicit viscosity, by pseudo-transient iteration or by a Crank-Nicolson split in the projection solver, so the viscous term stops setting the time step.",
+            "One set of kernels for every backend. ParallelStencil compiles them for Metal or for CPU threads, and a CUDA path exists in ParallelStencil although it is untested here."
+          ]
+        },
+        {
+          "title": "Verification",
+          "items": [
+            "A manufactured solution in all three geometries, converging at second order: 2.1e-03 in 2-D and 1.1e-03 axisymmetric at 64 squared, 7.0e-03 in 3-D at 32 cubed.",
+            "Blankenbach 1a at Ra = 10^4 gives Nu = 4.88024, which is 0.09 per cent below the reference at only 32 cells across.",
+            "The de Vahl Davis differentially heated cavity at Ra = 10^3, 10^4 and 10^5, within 0.18, 0.33 and 0.89 per cent of the published Nusselt numbers.",
+            "The MATLAB and Julia implementations return identical errors and identical iteration counts in double precision, which is the check that the port changed nothing."
+          ]
+        }
+      ],
+      "benchmarksTitle": "Benchmarks and speed",
+      "benchmarksLede": "Verification against published cases, and where the run time went. All timings were measured on an Apple M5 with 16 GB; the hatched bars are estimates, because the slowest versions were never run to completion.",
+      "benchmarks": [
+        {
+          "src": "/images/code/superg-speed-gpu.svg",
+          "type": "image",
+          "caption": "The same source on a GPU and on four CPU threads. Not quite like for like: the GPU solves in Float32 to a tolerance of 1e-4 and the CPU in Float64 to 1e-6, except the bottom pair, which is one iteration of identical work.",
+          "w": 590,
+          "h": 331,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/superg-speed-solvers.svg",
+          "type": "image",
+          "caption": "Where the time went in the Ra = 10^5 run at 64x64x16, one solver change at a time.",
+          "w": 590,
+          "h": 281,
+          "cutout": true,
+          "invert": true
+        },
+        {
+          "src": "/images/code/superg-speed-runs.svg",
+          "type": "image",
+          "caption": "The two target runs before and after. The hatched bars are estimates rather than measurements, because the slow versions were never run to completion.",
+          "w": 590,
+          "h": 331,
+          "cutout": true,
+          "invert": true
+        }
+      ],
+      "galleryColumns": 1,
+      "examples": [
+        "Rayleigh-Benard convection in 3-D",
+        "Blankenbach thermal convection benchmark",
+        "de Vahl Davis differentially heated cavity",
+        "Manufactured solution convergence test",
+        "Axisymmetric beaker in r-z",
+        "Single 3-D Stokes solve, timed",
+        "Power-law fluid at laboratory scale"
+      ],
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/okaragoz/SuperG",
+          "kind": "primary"
+        }
+      ]
     }
   ],
   "contributionsTitle": "Community codes",

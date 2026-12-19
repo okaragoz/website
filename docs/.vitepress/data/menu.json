@@ -37,6 +37,10 @@
         {
           "link": "/code/milet",
           "text": "MILET"
+        },
+        {
+          "link": "/code/superg",
+          "text": "SuperG"
         }
       ]
     },
@@ -159,6 +163,11 @@
               "text": "MILET",
               "link": "/code/milet",
               "desc": "Finite-element lithosphere and mantle dynamics"
+            },
+            {
+              "text": "SuperG",
+              "link": "/code/superg",
+              "desc": "GPU convection of power-law fluids in Julia"
             }
           ]
         },

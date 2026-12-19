@@ -80,6 +80,19 @@ const hero = computed(() => p.value?.media?.[0] || {})
     </div>
   </section>
 
+  <!-- Benchmarks sit after the gallery: the gallery shows what the code can
+       produce, this shows whether what it produces is right. One column, at
+       full width, because a chart read at half width is a decoration. -->
+  <section v-if="p.benchmarks && p.benchmarks.length" class="ok-codeproj__sec">
+    <h2 class="ok-codeproj__h2">{{ p.benchmarksTitle || 'Benchmarks' }}</h2>
+    <p v-if="p.benchmarksLede" class="ok-codeproj__para ok-codeproj__para--muted">{{ p.benchmarksLede }}</p>
+    <div class="ok-codeproj__bench">
+      <CodeMedia v-for="b in p.benchmarks" :key="b.src" :src="b.src" :type="b.type || 'image'"
+                 :caption="b.caption" :w="b.w" :h="b.h"
+                 :invert="!!b.invert" :cutout="!!b.cutout" />
+    </div>
+  </section>
+
   <section class="ok-codeproj__sec">
     <h2 class="ok-codeproj__h2">Worked examples</h2>
     <p class="ok-codeproj__note">Each ships as a runnable case in the documentation.</p>
@@ -171,6 +184,11 @@ const hero = computed(() => p.value?.media?.[0] || {})
 
 .ok-codeproj__fig { position: sticky; top: 96px; }
 @media (max-width: 860px) { .ok-codeproj__fig { position: static; } }
+
+/* One chart per row. They are all drawn at the same pixel width, so centring
+   them lines them up with each other, and the caption stays centred under the
+   figure as it does everywhere else on the site. */
+.ok-codeproj__bench { display: grid; gap: var(--ok-s-7); margin-top: var(--ok-s-6); }
 
 .ok-codeproj__sec { margin-top: var(--ok-band, 96px); }
 .ok-codeproj__h2 {
