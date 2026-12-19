@@ -231,22 +231,25 @@
     }
   ],
   "toolsTitle": "Tools",
-  "toolsLede": "Before a run can be built it has to be scaled, and before it can be scaled somebody has to work out what the tank is allowed to stand for. That part is software, and it is published on the open web so that anyone designing a comparable experiment can use it.",
+  "toolsLede": "Before a run can be built it has to be scaled, and before it is built at all it is worth knowing roughly what it will do. Both of those are software, published on the open web so that anyone designing a comparable experiment can use them.",
   "tools": [
     {
       "id": "scalelab",
-      "tag": "Experiment design",
+      "tag": "Design and simulation",
       "title": "ScaleLAB",
-      "body": "Every analogue run begins with a question that has to be settled before any fluid is poured: what does this tank actually stand for? ScaleLAB answers it, and it answers it from the laboratory end, because the laboratory is the part that cannot be argued with. The box is a given size, the fluids reach a given range of viscosity, and the run has to finish inside a working day. From those fixed quantities the tool works outwards to the natural system they can represent, building the viscosity and strength profile a planet would have under a stated gravity, geotherm and strain rate from published rock flow laws, and reporting the ratios of length, time, stress, viscosity and velocity that tie the two together. What comes back is a recipe rather than a verdict: which materials to blend, to what thickness, and what a centimetre and an hour in the tank are worth out there.",
+      "body": "Every analogue run begins with a question that has to be settled before any fluid is poured: what does this tank actually stand for? ScaleLAB answers it from the laboratory end, because the laboratory is the part that cannot be argued with. The box is a given size, the fluids reach a given range of viscosity, and the run has to finish inside a working day. From those fixed quantities the tool works outwards to the natural system they can represent, building the viscosity and strength profile a planet would have under a stated gravity, geotherm and strain rate from published rock flow laws, and reporting the ratios of length, time, stress, viscosity and velocity that tie the two together. What comes back is a recipe rather than a verdict: which materials to blend, to what thickness, and what a centimetre and an hour in the tank are worth out there.\n\nVersion 3 asks the next question. Once the experiment is designed, why wait until it is built to find out how it behaves? The scaled setup is now solved in the browser as a two-dimensional Stokes problem, so a drip, a thrust wedge or a rift can be watched through before anyone mixes a batch of silicone. The clock runs in both directions while it does: a day elapsed in the tank is reported alongside the millions of years it stands for, which is the conversion the whole exercise rests on and the one that is easiest to lose track of.",
       "items": [
         "Viscosity and strength profiles built from published flow laws, with diffusion and dislocation creep carried separately and a Mohr-Coulomb brittle layer above them.",
         "Scaling ratios for length, time, stress, viscosity and velocity solved together, so a change to one is answered by the rest instead of quietly leaving the set inconsistent.",
         "Required model viscosities and densities reported against what the lab can actually build, with a scan across gradient and thickness showing which cases are buildable at all.",
-        "Interactive views of the geometry and the rheology: the layer stack as it would stand in the box, and viscosity, strength and temperature against depth for the planet and the model side by side.",
+        "Two-dimensional Stokes simulation of the scaled setup in the browser: buoyancy-driven drips and plumes, and extensional and compressional sandbox runs with one or two moving walls.",
+        "A dedicated solver for pressure-dependent Drucker-Prager plasticity, so a brittle layer yields the way sand does rather than being stood in for by something viscous.",
+        "Deforming marker grids through the section, and fields for velocity, viscosity, plastic strain and material, so the internal deformation is visible rather than only the shape it ends in.",
+        "Surface topography evolving as the run proceeds, with profiles extracted at each step and exported alongside the numerical results.",
         "Worked presets for a Venus corona drip, a continental rift on Earth, a Martian mantle plume, Mercurian lobate scarps and lunar wrinkle ridges.",
         "Export of the whole setup to a LaMEM script at laboratory scale, an ASPECT parameter file at natural scale, and a neutral JSON that carries the same numbers into MILEVA and MILET."
       ],
-      "status": "Announced in November 2026 and still in development. The simulation exports are templates rather than parameter files that have been run, and a handful of flow laws and material entries are flagged inside the tool for checking against their sources.",
+      "status": "Version 3, December 2026, and still in active development. The simulation module is there to explore how a setup is likely to behave, not to stand in for a validated numerical model, and the LaMEM and ASPECT files remain templates rather than parameter sets that have been run. A handful of flow laws and material entries are flagged inside the tool for checking against their sources.",
       "links": [
         {
           "label": "Open ScaleLAB",
@@ -260,7 +263,14 @@
           "type": "image",
           "w": 1440,
           "h": 800,
-          "caption": "ScaleLAB with an eclogite root loaded as the driving body: the laboratory setup on the left, the scaling ratios it returns along the top, and the layer stack drawn as it would be built in the box."
+          "caption": "The design side. An eclogite root loaded as the driving body: the laboratory setup on the left, the scaling ratios it returns along the top, and the layer stack drawn as it would be built in the box."
+        },
+        {
+          "src": "/images/lab/scalelab-sim.webp",
+          "type": "image",
+          "w": 904,
+          "h": 820,
+          "caption": "The same setup solved before it is built. The root has descended on a long neck through a 25 by 30 centimetre tank, the marker grid records how the surrounding material moved out of its way, and the surface topography is tracked throughout. The readout gives the elapsed time twice over: 3.76 days in the laboratory, 2.30 million years in the planet."
         }
       ]
     }

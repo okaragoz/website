@@ -27,6 +27,10 @@ const crew = computed(() => labData.crew || [])
    The stack is capped by how many figures are in it, because an uncapped
    portrait figure is 1.3 times as tall as it is wide and two of them would
    run a long way past the bottom of the prose beside them. */
+/* A blank line in a body field starts a new paragraph, so a longer entry can
+   be written in the CMS as prose rather than as one unbroken block. */
+const paras = (s) => (s || '').split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
+
 const figsOf = (figs) => figs || []
 const capFor = (figs) => [0, 520, 380, 280][Math.min(figsOf(figs).length, 3)] || 280
 
@@ -71,12 +75,16 @@ function slug(t) {
       <div class="ok-lab__text">
         <span v-if="t.tag" class="ok-lab__tag">{{ t.tag }}</span>
         <h3 class="ok-lab__title">{{ t.title }}</h3>
-        <p class="ok-lab__body">{{ t.body }}</p>
+        <p v-for="(para, i) in paras(t.body)" :key="i" class="ok-lab__body">{{ para }}</p>
       </div>
+      <!-- No height cap here. These run the full width rather than sitting in
+           a column, so each one is already held to the measure, and a cap
+           would only shrink the taller figure below the size its labels stay
+           readable at. -->
       <div v-if="figsOf(t.figures).length" class="ok-lab__figs">
         <CodeMedia v-for="g in figsOf(t.figures)" :key="g.src"
                    :src="g.src" :type="g.type || 'image'" :caption="g.caption"
-                   :w="g.w" :h="g.h" :cap="capFor(t.figures)" />
+                   :w="g.w" :h="g.h" />
       </div>
       <div class="ok-lab__text">
         <ul v-if="t.items && t.items.length" class="ok-lab__list">
@@ -329,6 +337,11 @@ function slug(t) {
    together are the band break, and the full 34 on top of them is a hole. */
 .ok-lab__entry--tool { margin-top: var(--ok-s-7); row-gap: var(--ok-s-4); }
 .ok-lab__entry--tool .ok-lab__list { margin-top: 0; }
+/* A figure narrower than the column is centred by default, which here leaves
+   the second screenshot inset from the first and from the prose. In a stack
+   that runs the full width, one shared left edge reads straighter than three
+   near-misses, so the media is flush left and only the caption stays centred. */
+.ok-lab__entry--tool :deep(.ok-codefig .ok-codefig__media) { margin-inline: 0; }
 .ok-lab__status {
   margin: var(--ok-s-5) 0 0;
   font-size: var(--ok-t-caption);
@@ -351,6 +364,11 @@ function slug(t) {
   color: var(--ok-ink); margin: 4px 0 var(--ok-s-4);
 }
 .ok-lab__rig .ok-lab__row { padding: 7px 0; }
+/* `.vp-doc .ok-codefig` gives every figure 55px of vertical margin, which here
+   drops the photograph half a row below the specification it sits beside and
+   leaves the same gap again under the caption. Inside the panel the two
+   columns should start on the same line. */
+.ok-lab__rigbody .ok-codefig { margin: 0; }
 /* Numbers and the machine they belong to, divided at φ. */
 .ok-lab__rigbody {
   display: grid;

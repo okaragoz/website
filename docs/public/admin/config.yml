@@ -189,6 +189,21 @@ collections:
                   - { name: cutout, label: "Transparent background (no frame)", widget: boolean, required: false, default: false }
                   - { name: invert, label: "Line art: flip the ink on dark", widget: boolean, required: false, default: false }
               - { name: galleryColumns, label: "Gallery columns (1 for wide strips, 3 for square clips)", widget: number, value_type: int, required: false, default: 1 }
+              - { name: benchmarksTitle, label: "Benchmarks, section title", widget: string, required: false }
+              - { name: benchmarksLede, label: "Benchmarks, section lede", widget: text, required: false }
+              - name: benchmarks
+                label: "Benchmarks (full width, after the gallery)"
+                label_singular: Figure
+                widget: list
+                required: false
+                fields:
+                  - { name: src, label: "File", widget: file }
+                  - { name: type, label: Type, widget: select, options: ["image", "video", "gif"], default: image }
+                  - { name: caption, label: Caption, widget: text }
+                  - { name: w, label: "Width in pixels", widget: number, value_type: int }
+                  - { name: h, label: "Height in pixels", widget: number, value_type: int }
+                  - { name: cutout, label: "Transparent background (no frame)", widget: boolean, required: false, default: false }
+                  - { name: invert, label: "Line art: flip the ink on dark", widget: boolean, required: false, default: false }
               - { name: examples, label: "Worked examples", widget: list }
               - name: links
                 label: Links
