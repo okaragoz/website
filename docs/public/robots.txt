@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Cloudflare rewrites every mailto: into /cdn-cgi/l/email-protection#<hash>.
+# Crawlers drop the fragment, request the bare path and get a 404, on every
+# page of the site. Cloudflare's own guidance is to keep crawlers out of it.
+Disallow: /cdn-cgi/
+
 Sitemap: https://okaragoz.com/sitemap.xml
