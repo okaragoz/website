@@ -8,7 +8,7 @@
  *
  * Usage:  node scripts/update-publications.mjs [--out <path>]
  */
-import { writeFileSync } from 'node:fs'
+import { writeFileSync, readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, resolve } from 'node:path'
 
@@ -57,8 +57,12 @@ const keyOf = (s) => norm(s).slice(0, 48)
 const MEETING_DOI = /egusphere-egu\d|epsc(-dps)?\d{4}-|\/egu\d|lpsc|agu-?fall/i
 const isArticlePreprint = (p) =>
   p.type === 'preprint' && !MEETING_DOI.test(`${p.doi} ${p.url}`)
+// `LPI Contributions NNNN` is how Scholar cites a Lunar and Planetary Science
+// Conference abstract when it does not spell the meeting out, so it belongs
+// with the abstracts rather than in the articles tab. Matched on a word
+// boundary: `lpi` as a bare substring also sits inside ordinary words.
 const isConference = (venue, url) =>
-  /egu|epsc|envision|copernicus|workshop|abstract|conference|assembly|lpsc|agu fall/i.test(`${venue} ${url}`)
+  /egu|epsc|envision|copernicus|workshop|abstract|conference|assembly|lpsc|\blpi contrib|agu fall/i.test(`${venue} ${url}`)
 const isThesisOrCorr = (p) =>
   p.type === 'dissertation-thesis' ||
   /^corrigendum|^erratum/i.test(p.title) ||
@@ -154,6 +158,21 @@ async function main() {
   const peer = []
   const abstracts = []
 
+  // The venues we recorded last time, by title key. Scholar occasionally drops
+  // the venue string from a row it listed with one the week before, and an
+  // entry with no venue is indistinguishable from the junk the rule below
+  // exists to filter, so a real abstract would vanish from the site.
+  const prevVenue = new Map()
+  if (existsSync(OUT)) {
+    try {
+      const prev = JSON.parse(readFileSync(OUT, 'utf8'))
+      for (const e of [...(prev.peerReviewed || []), ...(prev.abstracts || [])]) {
+        const k = keyOf(e.title || '')
+        if (k && norm(e.venue)) prevVenue.set(k, e.venue)
+      }
+    } catch { /* no usable previous file; carry on without the fallback */ }
+  }
+
   // Where each title key was filed, so a later record of the same work can
   // replace the one already there rather than only being dropped.
   const placed = new Map()
@@ -166,7 +185,11 @@ async function main() {
     // Scholar without a venue is almost always a reworded duplicate of an ORCID
     // work (or junk); ORCID already covers it, so only take Scholar items that
     // carry a real venue (genuine Scholar-only conference entries).
-    if (p.type === 'scholar' && !norm(p.venue)) continue
+    if (p.type === 'scholar' && !norm(p.venue)) {
+      const kept = prevVenue.get(k)
+      if (!kept) continue
+      p.venue = kept                         // Scholar lost it; we still have it
+    }
     const entry = { title: fixCaps(p.title), year: p.year, venue: decodeEntities(p.venue), url: p.url }
     if (isArticlePreprint(p)) entry.preprint = true
     if (seenKey.has(k)) {                    // near-duplicate across sources
