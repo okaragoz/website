@@ -45,9 +45,9 @@ So the explanation of a type (ii) question has a shape you would not expect. It 
 
 The way physics actually produces these arguments is by taking limits, and this is where Batterman's title comes from. You do not explain universality by modelling a real system more carefully. You explain it by pushing some parameter to a limit that no real system occupies, and looking at the structure that survives.
 
-Phase transitions are the sharp case, because in the mathematics a genuine phase transition shows up as something non-smooth, a kink or a divergence, and you cannot get one in a system with a finite number of particles. The equations will not produce it. You have to take the number of particles to infinity.
+The critical point is the sharp case. In the mathematics, the non-smooth behaviour that marks a phase transition will not come out of a system with a finite number of particles at all, so you take the thermodynamic limit: the number of particles and the volume both to infinity, with the density held fixed. At a critical point even that does not rescue it, because the correlation length diverges and fluctuations stop being negligible at any scale. Batterman's word for this is that the thermodynamic limit is singular there.
 
-Every kettle in the world contains a finite number of water molecules. The infinity is not there. And yet, if you refuse to take that limit, on the grounds that it is unphysical, you lose the explanation of boiling.
+Every kettle in the world contains a finite number of water molecules. The infinity is not there. And yet refuse the limit, on the grounds that it is unphysical, and the explanation goes with it.
 
 This is the part that took me longest to accept, because it inverts the usual apology. We are trained to treat an idealisation as a convenience we would drop if we had better computers: the frictionless plane, the infinite half-space, the two-dimensional section through a three-dimensional experiment. Batterman's claim is that in cases like this the idealisation is not a cheaper substitute for the real thing. It is where the explanation lives. Take the limit away and you do not get a more accurate account of boiling, you get no account of boiling.
 
@@ -55,7 +55,7 @@ This is the part that took me longest to accept, because it inverts the usual ap
 
 The example that made it click for me is in the sky a few times a year.
 
-Geometrical optics, light as rays, does a good job on rainbows. It predicts that sunlight entering a raindrop and bouncing once inside comes back out with a sharp edge at about forty-two degrees from the anti-solar point, and that is why the bow sits where it does. It also predicts, at exactly that angle, that the brightness is infinite.
+Geometrical optics, light as rays, does a good job on rainbows. Descartes worked out that sunlight entering a raindrop, bouncing once off the back and coming out again leaves at a scattering angle with a minimum at 138 degrees, which is the 42 degrees from the anti-solar point that you actually look along, and no ray comes out inside that. The edge is the bow. On the ray theory, the intensity along that edge is infinite.
 
 It obviously is not, since rainbows are pretty rather than lethal.
 
@@ -67,7 +67,7 @@ Because that limit is singular: the behaviour at the limit is not the behaviour 
 
 Michael Berry, whose work runs underneath a lot of this book, made the general point: where the limit between two theories is singular, interesting structures live, and they belong to neither theory on its own. If the limit is smooth, the new thing is just the old thing with a correction and nobody needs new concepts. If it is singular, you need a way of thinking that borrows from both sides.
 
-This is also, incidentally, the honest version of a word people throw around. Emergence is not a vague feeling that the whole is more than its parts. In this telling it has an address: it is what happens at a singular limit.
+This is also where the book earns its last chapter. Emergence is normally explained in terms of parts and wholes, the idea being that a whole has properties its components do not, and Batterman's claim is that the part and whole story is not the essential thing and sometimes not present at all. What makes a property genuinely emergent rather than merely resultant, on his account, is that it sits at a physical singularity. The rainbow is his clinching case, because the singularity in the ray theory has nothing whatever to do with parts composing a whole. As he puts it, there are no parts in this case.
 
 ## What it did to my paper
 
@@ -115,7 +115,7 @@ It also means the thing my ridges cannot tell me is not a hole in the work. It i
 
 ### Reference
 
-Batterman, R. W. (2002). *The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence*. Oxford University Press.
+Batterman, R. W. (2002). *The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence*. Oxford University Press. The type (i) and type (ii) distinction is his, from a 1992 paper and restated in chapter 3; the two marks of universality are in chapter 2; the rainbow runs through chapters 6 and 8. The falling bridge is my example rather than his. He uses a buckling strut and a dice game that draws a Sierpinski triangle, both of which make the point with less melodrama.
 
 On the scaling side, G. I. Barenblatt's *Scaling* (Cambridge University Press, 2003) is the standard treatment of complete and incomplete similarity. The work on singular limits between theories owes a great deal to Michael Berry.
 
