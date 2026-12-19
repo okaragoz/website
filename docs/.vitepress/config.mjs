@@ -4,7 +4,7 @@ import menu from './data/menu.json' with { type: 'json' }
 // ── Site identity (update SITE if the domain changes) ──
 const SITE = 'https://okaragoz.com'
 const AUTHOR = 'Oguzcan Karagoz'
-const DEFAULT_DESC = 'Oguzcan Karagoz, planetary scientist studying the structural geology, tectonics and geodynamics of Mars, Venus and the icy moons.'
+const DEFAULT_DESC = 'Oguzcan Karagoz, Earth and planetary scientist studying the structural geology, tectonics and geodynamics of Mars, Venus and the icy moons.'
 const DEFAULT_OG_IMAGE = `${SITE}/images/hero/oguzcan-portrait.png`
 
 // ── Structured data ──
@@ -24,7 +24,7 @@ const PERSON_LD = {
   familyName: 'Karagoz',
   alternateName: 'Oğuzcan Karagöz',
   honorificPrefix: 'Dr.',
-  jobTitle: 'Planetary Scientist',
+  jobTitle: 'Earth and Planetary Scientist',
   description: DEFAULT_DESC,
   email: 'mailto:oguzcan.karagoz@geologie.uni-freiburg.de',
   url: SITE,
@@ -140,7 +140,7 @@ export default defineConfig({
     const desc = fm.excerpt || fm.description || DEFAULT_DESC
     const isHome = pageData.relativePath === 'index.md'
     const title = isHome
-      ? `${AUTHOR}, Planetary Scientist`
+      ? `${AUTHOR}, Earth and Planetary Scientist`
       : (pageData.title ? `${pageData.title} | ${AUTHOR}` : AUTHOR)
     const isPost = !!(fm.date && fm.category)
     const img = fm.image

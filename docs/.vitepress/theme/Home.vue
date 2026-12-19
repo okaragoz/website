@@ -37,7 +37,7 @@ import home from '../data/home.json'
         <img class="ok-idcard__portrait" :src="home.heroImage" :alt="home.heroImageAlt" />
         <div class="ok-idcard__body">
           <p class="ok-idcard__name">Oguzcan Karagoz</p>
-          <p class="ok-idcard__role">Planetary Scientist</p>
+          <p class="ok-idcard__role">Earth and Planetary Scientist</p>
           <p class="ok-idcard__affil">
             General Geology &amp; Structural Geology<br />
             Institute of Earth and Environmental Sciences<br />

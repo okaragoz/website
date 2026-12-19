@@ -43,7 +43,7 @@ function listen(e) {
           <img class="ok-post__avatar" src="/images/hero/oguzcan-hero.jpg" alt="" />
           <div class="ok-post__author">
             <span class="ok-post__authorname">Oguzcan Karagoz</span>
-            <span class="ok-post__authorrole">Planetary Scientist</span>
+            <span class="ok-post__authorrole">Earth and Planetary Scientist</span>
           </div>
         </div>
         <span class="ok-post__statval">{{ readingTime || 5 }} min read</span>
