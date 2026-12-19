@@ -474,13 +474,7 @@
         "Single 3-D Stokes solve, timed",
         "Power-law fluid at laboratory scale"
       ],
-      "links": [
-        {
-          "label": "Source on GitHub",
-          "href": "https://github.com/okaragoz/SuperG",
-          "kind": "primary"
-        }
-      ]
+      "links": []
     }
   ],
   "contributionsTitle": "Community codes",
