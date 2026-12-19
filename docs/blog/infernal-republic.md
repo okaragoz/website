@@ -124,7 +124,7 @@ Final station counts placed directly on the Inferno diagram. This is the cleanes
 
 The republic takes a strong authoritarian surge early, then partially recovers as the legal barrier rebuilds, which is the kind of result the institutional variables alone would have told me.
 
-The moral layer says more. Decay appears first as constitutional heresy, before anything illegal has happened. That is followed by a long stretch dominated by the fraud stations, mostly the deceptive classes, and then a wartime shock drives a large part of the council into violence against others. The later decades cool, and some members climb back towards the lighter stations. The autocrat does not move. He is in treachery for the whole second half of the run, which is the detail I keep coming back to: the institution recovered and the person who broke it did not.
+The moral layer says more than that. Decay appears first as constitutional heresy, before anything illegal has happened. That is followed by a long stretch dominated by the fraud stations, mostly the deceptive classes, and then a wartime shock drives a large part of the council into violence against others. The later decades cool, and some members climb back towards the lighter stations. The autocrat does not move. He is in treachery for the whole second half of the run, which is the detail I keep coming back to: the institution recovered and the person who broke it did not.
 
 The equations are here because the mechanics do not make sense without them, the figures because the argument is visual, and the full source is folded away at the bottom for anyone who wants to run it with different numbers. I would be curious what a historian makes of the station assignments, which are the part I am least confident in.
 

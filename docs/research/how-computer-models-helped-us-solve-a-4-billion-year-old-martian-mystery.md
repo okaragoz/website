@@ -16,11 +16,11 @@ What drew me in was smaller than the dichotomy itself. At Nilosyrtis Mensae, alo
 <CodeMedia src="/images/research/figures/mars-dichotomy-map.webp" type="image" :w="1400" :h="881"
            caption="Mars with the dichotomy boundary marked. The extensional structures sit along the boundary itself; the compressional ones lie several hundred kilometres out into the northern lowlands." />
 
-That pairing is familiar from Earth. It is what gravity-driven systems on passive continental margins look like: extension at the top of the slope, compression at the toe, with the whole thing sliding on something weak in between. The Gulf of Mexico and the Angolan margin both do it. The question was whether Mars could, and what would have to be buried underneath for it to work.
+That pairing is familiar from Earth, where it is what gravity-driven systems on passive continental margins look like: extension at the top of the slope, compression at the toe, with the whole thing sliding on something weak in between. The Gulf of Mexico and the Angolan margin both do it. The question was whether Mars could, and what would have to be buried underneath for it to work.
 
 ## Why model it
 
-Imagery alone cannot answer that. You can draw a cross-section that looks plausible and still be describing something that could not physically happen. A numerical model is a way of insisting on the physics: you set the rock properties and the gravity, and then you find out whether the structures form on their own.
+Imagery alone cannot answer that, because you can draw a cross-section that looks plausible and still be describing something that could not physically happen. A numerical model is a way of insisting on the physics: you set the rock properties and the gravity, and then you find out whether the structures form on their own.
 
 The simulations used the Norma code on a slice 700 kilometres wide and 20 kilometres deep, resolved finely enough for faults to develop rather than be imposed, with about four million markers each carrying its own material properties through the deformation.
 
@@ -47,7 +47,7 @@ Measuring the three structural domains as fractions of the section length:
 
 The combined model is the closest, and the remaining gap runs the right way: erosion and burial have hidden some of the extensional structures, so the real extensional domain should measure smaller than it was.
 
-The viscosity contrast is the control. The frictional detachment will not go below about 10<sup>21</sup> Pa s however much fluid pressure you give it, while the viscous one sits at 10<sup>17</sup> to 10<sup>18</sup>. You need three to four orders of magnitude between the two to reproduce the pattern, which is a specific and testable claim about what is down there.
+The viscosity contrast is what controls all of this. The frictional detachment will not go below about 10<sup>21</sup> Pa s however much fluid pressure you give it, while the viscous one sits at 10<sup>17</sup> to 10<sup>18</sup>. You need three to four orders of magnitude between the two to reproduce the pattern, which is a specific and testable claim about what is down there.
 
 ## What that implies about early Mars
 
@@ -63,17 +63,17 @@ Something then had to start it, somewhere between 3.8 and 3.6 billion years ago.
 
 The detachments are kilometres down and no orbital dataset will see them. What the models provide is the inverse: given the structures at the surface, what must exist below to produce them.
 
-They also constrain the timing. The sequence of early extension, a shift in where strain is accommodated, peak compression, then stabilisation is not recoverable from a static surface.
+They also constrain the timing, because the sequence of early extension, a shift in where strain is accommodated, peak compression, then stabilisation is not recoverable from a static surface.
 
-And they rule things out. Showing that the frictional-only and viscous-only cases fail is as much of the result as showing that the combined case succeeds.
+And they rule things out, which matters just as much: showing that the frictional-only and viscous-only cases fail is as much of the result as showing that the combined case succeeds.
 
-One independent check is worth noting. InSight has detected seismic discontinuities in the lowland crust at 8 ± 2 kilometres, which is within the depth range the model requires for the lowland detachment. That is not confirmation, but it is the right number in the right place.
+One independent check is worth noting here. InSight has detected seismic discontinuities in the lowland crust at 8 ± 2 kilometres, which is within the depth range the model requires for the lowland detachment. That is not confirmation, but it is the right number in the right place.
 
 ## How it compares to Earth
 
 The wedge angle for the Martian system comes out at about 0.4°, which is in the same range as terrestrial gravity-driven margins and close to the Angolan one in particular. The mechanics transfer.
 
-The materials do not. On Earth these systems develop in marine sediments as a margin subsides. On Mars this one is built from impact-generated material and the residue of a short-lived ocean, which is a setting Earth does not offer. It also means the model leans on the giant-impact origin for the northern lowlands: without that impact there is no weak layer, and without the weak layer the system does not behave this way.
+The materials do not transfer at all. On Earth these systems develop in marine sediments as a margin subsides. On Mars this one is built from impact-generated material and the residue of a short-lived ocean, which is a setting Earth does not offer. It also means the model leans on the giant-impact origin for the northern lowlands: without that impact there is no weak layer, and without the weak layer the system does not behave this way.
 
 ---
 

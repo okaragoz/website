@@ -17,17 +17,17 @@ It is a fair question, and the sharpest version of it was worked out by a young 
 
 Karl Popper (1902-1994) grew up in Vienna in the last years of the Austro-Hungarian Empire, in a city that was arguing with itself about more or less everything. Freud's psychoanalysis, the logical positivism of the Vienna Circle, Marx, Einstein, and under all of it the question of what it means to know anything.
 
-He was not a sheltered academic. He trained as a teacher, worked with children in the poor districts of Vienna alongside Alfred Adler, and watched totalitarian movements take hold around him through the 1920s and 1930s. That is the background to his conviction that telling good ideas from bad ones is not a parlour game. He fled the Nazis, spent the war in New Zealand, and ended up at the London School of Economics, where he taught for decades. *The Logic of Scientific Discovery* (1934), *The Open Society and Its Enemies* (1945) and *Conjectures and Refutations* (1963) made him a defender of scientific rationality and political liberalism in roughly equal measure. He was knighted in 1965.
+He was not a sheltered academic by any stretch. He trained as a teacher, worked with children in the poor districts of Vienna alongside Alfred Adler, and watched totalitarian movements take hold around him through the 1920s and 1930s. That is the background to his conviction that telling good ideas from bad ones is not a parlour game. He fled the Nazis, spent the war in New Zealand, and ended up at the London School of Economics, where he taught for decades. *The Logic of Scientific Discovery* (1934), *The Open Society and Its Enemies* (1945) and *Conjectures and Refutations* (1963) made him a defender of scientific rationality and political liberalism in roughly equal measure. He was knighted in 1965.
 
 The thing he is remembered for, though, he had worked out as a young man, and it fits in a sentence.
 
 ## The problem he noticed
 
-Picture Vienna in 1919. Einstein's relativity, Marx's theory of history, Freud's psychoanalysis and Adler's individual psychology are all on the table and all presenting themselves as science. Popper found them all interesting. What bothered him was that they were not scientific in the same way, and it took him a while to say why.
+Picture Vienna in 1919, where Einstein's relativity, Marx's theory of history, Freud's psychoanalysis and Adler's individual psychology are all on the table and all presenting themselves as science. Popper found them all interesting. What bothered him was that they were not scientific in the same way, and it took him a while to say why.
 
 It was not about which ones were true. He was quite happy to concede that science gets things wrong and that pseudoscience occasionally stumbles onto something. The difference he saw was stranger. Freud, Adler and Marx seemed to explain everything. Whatever happened, a believer could find confirmation in it.
 
-Working with Adler brought it home. Popper once described a case that did not look to him like it fitted Adler's theory of inferiority feelings at all. Adler analysed it confidently, without having seen the child. Asked how he could be so sure, Adler said: "Because of my thousandfold experience." Popper's reply is the whole argument in one line: "And with this new case, I suppose, your experience has become thousand-and-one-fold."
+Working with Adler brought it home, and the story he tells is the one everyone remembers. Popper once described a case that did not look to him like it fitted Adler's theory of inferiority feelings at all. Adler analysed it confidently, without having seen the child. Asked how he could be so sure, Adler said: "Because of my thousandfold experience." Popper's reply is the whole argument in one line: "And with this new case, I suppose, your experience has become thousand-and-one-fold."
 
 Every observation was read through the theory and then counted as evidence for it. But evidence of what? Only that the case could be described in those terms. A man drowns a child: repression. A man saves a child: sublimation. The theory fits either outcome, which means neither outcome was ever at risk, which means neither outcome told you anything.
 
@@ -43,7 +43,7 @@ Four things follow, and he states them more or less like this. Confirmations are
 
 ## Where I actually use it
 
-This is not seminar furniture. It is a working filter, and I reach for it often.
+This is not seminar furniture but a working filter, and I reach for it often.
 
 Astrology was Popper's own favourite example, and it still works. Astrologers accumulate confirming evidence endlessly: horoscopes that feel accurate, predictions that seem to land. The predictions are loose enough that a miss can always be reinterpreted. Nothing can go wrong, which is exactly why nothing can go right either.
 

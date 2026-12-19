@@ -9,7 +9,7 @@ tags: ["research"]
 
 # Unraveling Mars's Hidden Plume History Through Wrinkle Ridges
 
-Tharsis is hard to miss. It is a volcanic bulge roughly 6,000 kilometres across, standing more than 20 kilometres above the surrounding plains, built up over something like four billion years. The question people have asked for decades is what put it there. The question I find more interesting is whether whatever put it there stayed in one place.
+Tharsis is hard to miss on any map of Mars. It is a volcanic bulge roughly 6,000 kilometres across, standing more than 20 kilometres above the surrounding plains, built up over something like four billion years. The question people have asked for decades is what put it there. The question I find more interesting is whether whatever put it there stayed in one place.
 
 Wrinkle ridges are a way to ask that. They are the long, wave-like features that run across much of the Martian surface, and each one is a record of the compression that was acting on the crust at the moment it formed. If the compression came from something rising underneath Tharsis, the ridges should be arranged around it.
 
@@ -20,7 +20,7 @@ Wrinkle ridges are a way to ask that. They are the long, wave-like features that
 
 We mapped 650 individual wrinkle ridges across the western hemisphere, 77,294 kilometres of them end to end, which is close to twice the circumference of Earth. Those were then cut into 34,741 segments of about two kilometres each, and every segment was measured against high-resolution imagery and elevation data.
 
-The logic is straightforward. A ridge driven by stress from a single source should curve around that source, the way ripples curve around the point where a stone went into the water. Measure how far each segment departs from a perfect circle and you can work backwards to where the stress was coming from.
+The logic behind that is straightforward enough. A ridge driven by stress from a single source should curve around that source, the way ripples curve around the point where a stone went into the water. Measure how far each segment departs from a perfect circle and you can work backwards to where the stress was coming from.
 
 ## Five centres, not one
 

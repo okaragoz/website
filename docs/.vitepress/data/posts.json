@@ -1,6 +1,15 @@
 {
   "blog": [
     {
+      "slug": "devil-in-the-details",
+      "title": "The Devil in the Details: Why More Detail Can Explain Less",
+      "date": "2026-12-19",
+      "image": "https://images.unsplash.com/photo-1589307579417-cae6cbac05dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000",
+      "excerpt": "A while ago I wrote a paper arguing that the spacing of wrinkle ridges around Tharsis tells you how weak the layer beneath them had to be. The ridges sit roughly forty kilometres apart over an enormous area, that spacing is set by the mechanics of the layer the whole system slides on, and running…",
+      "url": "/blog/devil-in-the-details",
+      "readingTime": 13
+    },
+    {
       "slug": "are-cats-really-liquids",
       "title": "Are Cats Really Liquids? The Surprisingly Serious Science Behind a Very Funny Question",
       "date": "2026-11-19",
@@ -97,7 +106,7 @@
       "title": "Unraveling Mars's Hidden Plume History Through Wrinkle Ridges",
       "date": "2025-02-26",
       "image": "https://images.unsplash.com/photo-1650208312823-4a676f114aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=2000",
-      "excerpt": "Tharsis is hard to miss. It is a volcanic bulge roughly 6,000 kilometres across, standing more than 20 kilometres above the surrounding plains, built up over something like four billion years. The question people have asked for decades is what put it there. The question I find more interesting is…",
+      "excerpt": "Tharsis is hard to miss on any map of Mars. It is a volcanic bulge roughly 6,000 kilometres across, standing more than 20 kilometres above the surrounding plains, built up over something like four billion years. The question people have asked for decades is what put it there. The question I find…",
       "url": "/research/mars-plumes",
       "readingTime": 5
     },

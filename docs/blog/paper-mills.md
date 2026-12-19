@@ -39,7 +39,7 @@ Cabanac's group turned the observation into the Problematic Paper Screener, whic
 
 ## Why anyone buys
 
-Publish or perish, still, after everything.
+The answer is publish or perish, still, after everything that has been written about it.
 
 Career advancement in most academic systems runs on publication counts, and the requirement has spread well beyond the people who were trained to do research. Doctors need publications for promotion. So do teachers at vocational schools. More than half of medical residents in China admit to misconduct of some kind, buying papers among it (Science, 2024), and the reason is not mysterious: publications remain the cheapest route to promotion for people who have neither the training nor the hours to produce them honestly.
 
@@ -57,11 +57,11 @@ The structural advantage sits with the mills. They can abandon a tactic the mome
 
 The literature is a shared resource and this contaminates it. Researchers who build on a fabricated result spend months and grant money reaching a dead end, and never find out why. Clinicians making decisions from synthesised data can harm patients. The premise that work accumulates, that you can stand on what came before, stops holding when a measurable fraction of what came before did not happen.
 
-It is also straightforwardly unfair. Someone with a short and honest publication record loses the job or the grant to someone whose record was purchased, and the selection pressure runs in the wrong direction for as long as nobody checks.
+It is also straightforwardly unfair, because someone with a short and honest publication record loses the job or the grant to someone whose record was purchased, and the selection pressure runs in the wrong direction for as long as nobody checks.
 
 There is public trust to lose too, at a point where we are asking the public to act on scientific advice about climate, pandemics and technologies nobody has lived with yet.
 
-And there is money. Public universities fund research and publication incentives out of taxes and tuition. Every euro that ends up paying for a fabricated paper is a euro that did not go to work that was actually done (The Conversation, 2025).
+There is money in it too, because public universities fund research and publication incentives out of taxes and tuition. Every euro that ends up paying for a fabricated paper is a euro that did not go to work that was actually done (The Conversation, 2025).
 
 ## What might help
 

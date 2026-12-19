@@ -47,7 +47,7 @@ Chen and Molnar proposed it in 1983, and Burov and Watts developed it further in
 
 If the other two feel too neatly layered for the actual mess of tectonics, this one is the mess. A fragmented lithosphere: blocks of crust and mantle as the scoops, separated by deep fault zones as the melted, fluid-filled gaps between them. As the ice cream softens at those edges, the boundaries weaken, which is close to what real plates do along transform faults and rift zones.
 
-Fluid matters here, water above all. It lowers rock strength and speeds up deformation, and it concentrates at plate boundaries, which is part of why deformation concentrates there too. I find this the most useful picture for the long-lived structures, the San Andreas or the Alpine Fault in New Zealand, where the interesting physics is all in the boundary rather than in the blocks.
+Fluid matters here, water above all, because it lowers rock strength and speeds up deformation, and it concentrates at plate boundaries, which is part of why deformation concentrates there too. I find this the most useful picture for the long-lived structures, the San Andreas or the Alpine Fault in New Zealand, where the interesting physics is all in the boundary rather than in the blocks.
 
 * * *
 

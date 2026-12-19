@@ -51,7 +51,7 @@ Microwave emissivity differs measurably between the hanging wall, the footwall, 
 
 **Frictional melting** is real and Venus should be good at it. Its rocks start at 450 °C, much closer to their melting point; they are dry, and dry rocks are stronger and generate more heat when they slip; and they are mafic, so they melt at lower temperatures than quartz-rich continental rock. Our estimate is that Venus produces roughly four times the frictional melt Earth would for a fault of the same size.
 
-It still is not enough. Those volumes are centimetres to perhaps a metre thick, which is invisible at Magellan's 75-metre resolution. Frictional melting almost certainly glazes these fault planes. It cannot build a 300-kilometre smooth plain.
+It still is not enough on its own. Those volumes are centimetres to perhaps a metre thick, which is invisible at Magellan's 75-metre resolution. Frictional melting almost certainly glazes these fault planes. It cannot build a 300-kilometre smooth plain.
 
 **Magma from below** can. Eastern Aphrodite Terra is scattered with volcanic edifices and sits near several large coronae, which are raised by mantle plumes and have partly molten interiors that work as reservoirs. An active fault develops a damage zone of fractures around its main plane, and those open pathways for magma to move upward under the pressure gradients along the fault. As the fault moves, a slurry of magma and broken rock is driven up until it reaches the surface: the magma, being runnier, spreads out as the smooth plains, and the coarser fraction piles into the rugged hills.
 
@@ -62,7 +62,7 @@ It still is not enough. Those volumes are centimetres to perhaps a metre thick, 
 
 Whichever source dominates, the mechanical consequence is the same: melt on a fault plane removes most of the friction. A liquid has essentially none, and a thin film is enough to let the two walls slide. That is how a low-angle normal fault works on a planet with no water.
 
-It is also self-sustaining. Movement opens fractures that tap a reservoir, or generates melt directly; the melt coats the plane and drops the friction; the lower friction allows continued movement at a shallow angle; and that movement brings up more melt.
+It is also self-sustaining, which is the part that matters. Movement opens fractures that tap a reservoir, or generates melt directly; the melt coats the plane and drops the friction; the lower friction allows continued movement at a shallow angle; and that movement brings up more melt.
 
 ## A planet that is not sitting still
 
@@ -80,7 +80,7 @@ On Earth water usually does it, weakening rock chemically and lowering friction 
 
 The answer this work points to is melt. On a hot, dry planet, melt lubrication may occupy the role water occupies here, which makes the coupling between faulting and magmatism central rather than incidental to how such a planet deforms.
 
-That has a bearing beyond Venus. The early Earth was much hotter and its crust probably behaved more like this. Some of the oldest fault zones on Earth may have worked the same way, with melt doing the lubricating long before plate tectonics in its modern form existed.
+That has a bearing beyond Venus, because the early Earth was much hotter and its crust probably behaved more like this. Some of the oldest fault zones on Earth may have worked the same way, with melt doing the lubricating long before plate tectonics in its modern form existed.
 
 ## What would settle it
 

@@ -11,7 +11,7 @@ tags: ["blog"]
 
 I spend a good part of my working life watching silicone move. A few centimetres of it sit in a tank in the laboratory, standing in for tens of kilometres of lithosphere, and over an afternoon it does what rock takes ten million years to do. Visitors almost always ask the same question, usually while poking it: is that stuff solid, or is it liquid? The honest answer is that the question is badly posed, and the clearest way I know to explain why involves cats.
 
-You know the behaviour. An empty cardboard box appears on the floor and within the hour there is a cat inside it. A sink, a mixing bowl, a shoe: anything with a bottom and sides eventually has something poured into it. The same animal that stretches the full length of a sofa will fold itself into a container you would have sworn was too small, then hold the pose without moving for an hour.
+You know the behaviour already: an empty cardboard box appears on the floor and within the hour there is a cat inside it. A sink, a mixing bowl, a shoe: anything with a bottom and sides eventually has something poured into it. The same animal that stretches the full length of a sofa will fold itself into a container you would have sworn was too small, then hold the pose without moving for an hour.
 
 So the silly version of my visitors' question is this one, and it has been circulating on the internet for years: **are cats actually liquids?**
 
@@ -57,7 +57,7 @@ It is also used, with a very large $T$, for the planet I work on.
 
 ## What cats have in common with rocks
 
-Pick up a rock. Under ordinary conditions it is the most solid thing within reach. Drop it and it might fracture. Lean on it for a few seconds and it will not measurably deform.
+Pick up a rock and it is, under ordinary conditions, the most solid thing within reach. Drop it and it might fracture, lean on it for a few seconds and it will not measurably deform.
 
 Now leave it in the Earth's crust for ten million years at depth, under pressure, warm. Minerals creep. Dislocations move through the lattice, atoms diffuse around grain boundaries, and the rock accumulates permanent strain without ever melting or breaking. The mantle convects for exactly this reason, and it is not liquid while it does so. What is happening down there is the very slow deformation of a solid under a load that never lets up.
 
@@ -69,7 +69,7 @@ The differences are real and worth stating. A cat changes shape through muscle a
 
 Having settled the relaxation time, Fardin pushes on into territory where the analogy starts to creak, which is where the paper gets interesting.
 
-Surface tension comes first. In an ordinary liquid it comes from the molecular interactions at the interface, and it is why a small droplet pulls itself towards a sphere, why thin liquid bridges pinch off, and why liquid surfaces take the shapes they do. Fardin extends this to cats, including a section on extensional rheology illustrated with a cat stretched along its own body axis. Extensional flow, where a material is pulled apart rather than sheared, really does behave differently from shear, and the difference matters a great deal for polymer solutions. There is even a feline version of the capillary thinning and breakup experiment, borrowed from a standard method for measuring extensional properties.
+Surface tension comes first, and in an ordinary liquid it arises from the molecular interactions at the interface, and it is why a small droplet pulls itself towards a sphere, why thin liquid bridges pinch off, and why liquid surfaces take the shapes they do. Fardin extends this to cats, including a section on extensional rheology illustrated with a cat stretched along its own body axis. Extensional flow, where a material is pulled apart rather than sheared, really does behave differently from shear, and the difference matters a great deal for polymer solutions. There is even a feline version of the capillary thinning and breakup experiment, borrowed from a standard method for measuring extensional properties.
 
 Out of that comes a second dimensionless group, the capillary number:
 
@@ -83,11 +83,11 @@ The problem is that a cat's outline is not an interface in any sense the equatio
 
 Anyone who has tried to move a cat that does not want to be moved knows that feline deformation has a threshold.
 
-Fardin handles this with yield stress. Some materials simply do not flow until the applied stress passes a critical value. Toothpaste in a tube holds its shape indefinitely and then moves as soon as you squeeze hard enough; the idealised Bingham model is the standard way to write that down. The paper illustrates it with a kitten in a tilted jar that declines to pour out under gravity, and proposes that the stress has not exceeded the kitten's yield stress. The real explanation involves four limbs, some muscle tone and a decision, but the analogy is not wasted.
+Fardin handles this with yield stress, the property some materials have of not flowing at all until the applied stress passes a critical value. Toothpaste in a tube holds its shape indefinitely and then moves as soon as you squeeze hard enough; the idealised Bingham model is the standard way to write that down. The paper illustrates it with a kitten in a tilted jar that declines to pour out under gravity, and proposes that the stress has not exceeded the kitten's yield stress. The real explanation involves four limbs, some muscle tone and a decision, but the analogy is not wasted.
 
 Yield stress is doing serious work elsewhere. Mudflows, pastes and dense suspensions all hold still below a critical stress and move above it. In geodynamics, plastic yielding is how we represent the fact that rock strength caps the stress a layer can carry before it deforms irreversibly, and where that cap sits determines whether strain localises onto a fault or spreads out. The question behind all of it is the same one the kitten poses: what is holding this material in place, and what would have to change before it moves?
 
-In the kitten's case, probably nothing. It has decided.
+In the kitten's case the answer is probably nothing, because it has decided.
 
 ## Friction, sliding and the kitchen floor
 
@@ -103,9 +103,9 @@ The useful residue is a distinction worth keeping: what a material does is not o
 
 The most interesting limitation shows up near the end of the paper, and it is the one that actually breaks the analogy.
 
-Ordinary fluids are passive. They respond to what is done to them: impose a pressure gradient on water and it flows, shear a viscous liquid between two plates and it deforms according to your boundary conditions and its own properties. The material contributes no energy of its own.
+Ordinary fluids are passive, in the sense that they respond to what is done to them: impose a pressure gradient on water and it flows, shear a viscous liquid between two plates and it deforms according to your boundary conditions and its own properties. The material contributes no energy of its own.
 
-Cats do. They have muscles, they change posture, and they react to what is happening around them. Fardin therefore files them as active rheological materials, which connects to a real and active field. Active matter studies systems whose individual components burn energy to generate motion or force: bacterial suspensions, sheets of migrating cells, biological tissue, flocks. These systems do things passive materials cannot. They move without being pushed, build structure on their own, generate internal stresses, and set up flow patterns with no external forcing at all.
+Cats do supply their own, because they have muscles, they change posture, and they react to what is happening around them. Fardin therefore files them as active rheological materials, which connects to a real and active field. Active matter studies systems whose individual components burn energy to generate motion or force: bacterial suspensions, sheets of migrating cells, biological tissue, flocks. These systems do things passive materials cannot. They move without being pushed, build structure on their own, generate internal stresses, and set up flow patterns with no external forcing at all.
 
 A cat turning around in a cylindrical container is not a bacterial suspension. But the comparison raises a question that active matter research has to answer seriously: if the system supplies its own motion, what is the deformation rate you should put in the denominator? How do you separate the material's response from the forces it is generating internally? Can a single relaxation time describe something like that at all?
 
@@ -113,7 +113,7 @@ Those are open difficulties in the study of living materials. The cat makes them
 
 ## When flow goes unstable
 
-The last technical thread is instability. Flows do not always stay smooth; above certain conditions a small disturbance grows instead of dying, and you get secondary motions, vortices, or something closer to chaos. In ordinary fluid mechanics the Reynolds number tells you where inertia starts to win over viscosity. In viscoelastic materials, elastic stress can destabilise a flow even when inertia is negligible, which still surprises people.
+The last technical thread is instability, and it starts from the fact that flows do not always stay smooth: above certain conditions a small disturbance grows instead of dying, and you get secondary motions, vortices, or something closer to chaos. In ordinary fluid mechanics the Reynolds number tells you where inertia starts to win over viscosity. In viscoelastic materials, elastic stress can destabilise a flow even when inertia is negligible, which still surprises people.
 
 The group for that is the Weissenberg number, relaxation time against deformation rate:
 
@@ -137,7 +137,7 @@ That is the second lesson, and the more important one. A description can be eleg
 
 ## So, are cats liquids?
 
-Strictly, no. They are animals, made of tissues with different mechanical properties, and they control their own shape. Fitting into a container is not evidence that anything obeys the constitutive equations of a simple fluid.
+Strictly speaking, no. They are animals, made of tissues with different mechanical properties, and they control their own shape. Fitting into a container is not evidence that anything obeys the constitutive equations of a simple fluid.
 
 Less strictly, they do show behaviour that resembles the deformation and shape adaptation of complex materials, and the resemblance is close enough to be worth something. A cat crossing a room and a cat settling into a bowl look mechanically like two different substances, and the only variable that moved was time. As illustrations go, that one is hard to beat.
 

@@ -66,7 +66,7 @@ The closest analogue on Earth is the Yakima fold belt in Washington State, where
 
 The crust went through real horizontal shortening, varying with position: about 116 metres nearer the Tharsis centre and 56 metres further out, from the Lunae Planum measurements.
 
-Thin-skinned deformation requires mechanical layering. You cannot decouple the upper crust from the lower crust without a weak layer between them, so the geometry is itself evidence that one existed.
+Thin-skinned deformation requires mechanical layering, because you cannot decouple the upper crust from the lower crust without a weak layer between them, so the geometry is itself evidence that one existed.
 
 Brittle faulting and ductile folding occurring side by side constrains the conditions in the upper few kilometres during the Hesperian, roughly 3.6 to 3.9 billion years ago. And if the detachment really does sit at the base of a permafrost layer, the depth at which these faults flatten is an indirect measurement of where liquid water was.
 
